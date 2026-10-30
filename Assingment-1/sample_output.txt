@@ -1,0 +1,23 @@
+DSA-II Programming Assignment 1: Two-Pointer Technique
+=========================================================
+
+PART A - Remove Duplicates from Sorted Array
+Input: [1, 1, 2, 2, 2, 3, 4, 4]
+Reference result: [1, 2, 3, 4], k = 4
+Optimized result: [1, 2, 3, 4], k = 4
+
+PART B - Pair Sum in Sorted Array
+Input: [1, 2, 4, 7, 11, 15], Target = 15
+Brute-force result: (2, 4) -> values (4, 11)
+Two-pointer result: (2, 4) -> values (4, 11)
+
+Required Test Cases
+-------------------
+Duplicate Test 1: k = 4, prefix = [1, 2, 3, 4]
+Duplicate Test 2: k = 1, prefix = [5]
+Duplicate Test 3: k = 0, prefix = []
+Duplicate Test 4: k = 3, prefix = [-3, -1, 0]
+Pair Test 1: (2, 4) -> values (4, 11)
+Pair Test 2: (-1, -1)
+Pair Test 3: (-1, -1)
+Pair Test 4: (0, 3) -> values (1, 3)
