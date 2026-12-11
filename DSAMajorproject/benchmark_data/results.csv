@@ -1,0 +1,73 @@
+family,n,capacity,method,value,optimum,ops_or_nodes,median_ms,min_ms,max_ms,peak_kb,status
+uncorrelated,20,540,DP,762,762,9739,0.683,0.671,0.7,28.4,correct
+uncorrelated,20,540,B&B fractional,762,762,72,0.043,0.043,0.055,2.1,correct
+uncorrelated,20,540,B&B sum-bound,762,762,14243,3.325,3.079,3.694,2.2,correct
+uncorrelated,40,1087,DP,1745,1745,41346,3.167,3.087,3.263,82.2,correct
+uncorrelated,40,1087,B&B fractional,1745,1745,82,0.086,0.08,0.134,5.9,correct
+uncorrelated,40,1087,B&B sum-bound,1745,1745,2000001,448.078,445.127,453.713,6.2,truncated
+uncorrelated,80,2103,DP,3226,3226,164114,13.109,12.902,13.342,243.0,correct
+uncorrelated,80,2103,B&B fractional,3226,3226,105,0.25,0.248,0.282,18.8,correct
+uncorrelated,80,2103,B&B sum-bound,3226,3226,2000001,428.17,422.705,451.926,20.3,truncated
+uncorrelated,160,4434,DP,6512,6512,700731,55.175,54.872,55.749,859.8,correct
+uncorrelated,160,4434,B&B fractional,6512,6512,538,0.924,0.919,0.971,58.7,correct
+uncorrelated,160,4434,B&B sum-bound,6512,6512,2000001,408.406,406.629,416.391,60.4,truncated
+weakly,20,540,DP,578,578,9739,0.716,0.715,0.725,25.1,correct
+weakly,20,540,B&B fractional,578,578,103,0.048,0.046,0.065,2.1,correct
+weakly,20,540,B&B sum-bound,578,578,88204,19.516,19.466,19.98,2.1,correct
+weakly,40,1087,DP,1203,1203,41346,3.288,3.253,3.311,78.0,correct
+weakly,40,1087,B&B fractional,1203,1203,402,0.194,0.192,0.207,4.4,correct
+weakly,40,1087,B&B sum-bound,1203,1203,2000001,442.152,437.754,447.224,5.3,truncated
+weakly,80,2103,DP,2297,2297,164114,12.56,12.545,12.961,239.2,correct
+weakly,80,2103,B&B fractional,2297,2297,340,0.253,0.252,0.267,14.2,correct
+weakly,80,2103,B&B sum-bound,2297,2297,2000001,437.915,432.321,439.554,15.9,truncated
+weakly,160,4434,DP,4829,4829,700731,54.521,54.341,55.032,855.9,correct
+weakly,160,4434,B&B fractional,4829,4829,3773,2.0,1.987,2.038,44.5,correct
+weakly,160,4434,B&B sum-bound,4829,4829,2000001,432.286,427.702,434.571,47.5,truncated
+strongly,10,274,DP,334,334,2202,0.154,0.152,0.158,7.7,correct
+strongly,10,274,B&B fractional,334,334,104,0.04,0.04,0.053,1.4,correct
+strongly,10,274,B&B sum-bound,334,334,890,0.193,0.192,0.201,1.4,correct
+strongly,20,540,DP,670,670,9739,0.744,0.741,0.784,26.2,correct
+strongly,20,540,B&B fractional,670,670,1124,0.407,0.402,0.415,2.3,correct
+strongly,20,540,B&B sum-bound,670,670,699939,146.856,145.045,148.022,2.3,correct
+strongly,30,779,DP,979,979,21841,1.767,1.722,1.836,48.1,correct
+strongly,30,779,B&B fractional,979,979,16944,5.489,5.471,5.595,3.6,correct
+strongly,30,779,B&B sum-bound,979,979,2000001,413.772,409.933,416.014,3.6,truncated
+strongly,40,1087,DP,1357,1357,41346,3.327,3.302,3.365,79.2,correct
+strongly,40,1087,B&B fractional,1357,1357,11469,3.575,3.548,3.702,6.3,correct
+strongly,40,1087,B&B sum-bound,1357,1357,2000001,409.423,404.31,413.149,6.3,truncated
+equal_ratio,10,274,DP,822,822,2202,0.16,0.16,0.162,10.9,correct
+equal_ratio,10,274,B&B fractional,822,822,150,0.053,0.052,0.068,1.4,correct
+equal_ratio,10,274,B&B sum-bound,822,822,671,0.148,0.147,0.162,1.5,correct
+equal_ratio,20,540,DP,1620,1620,9739,0.735,0.715,0.746,28.8,correct
+equal_ratio,20,540,B&B fractional,1620,1620,139,0.053,0.053,0.068,2.2,correct
+equal_ratio,20,540,B&B sum-bound,1620,1620,577826,120.875,119.687,121.512,2.4,correct
+equal_ratio,30,779,DP,2337,2337,21841,1.601,1.588,1.63,50.2,correct
+equal_ratio,30,779,B&B fractional,2337,2337,63,0.044,0.044,0.056,3.0,correct
+equal_ratio,30,779,B&B sum-bound,2337,2337,2000001,425.5,419.722,429.171,3.3,truncated
+equal_ratio,40,1087,DP,3261,3261,41346,3.025,3.018,3.06,81.4,correct
+equal_ratio,40,1087,B&B fractional,3261,3261,66,0.06,0.06,0.077,4.3,correct
+equal_ratio,40,1087,B&B sum-bound,3261,3261,2000001,412.995,405.404,414.603,5.4,truncated
+dominant,20,502,DP,2704,2704,9056,0.705,0.699,0.708,28.6,correct
+dominant,20,502,B&B fractional,2704,2704,75,0.047,0.042,0.068,2.2,correct
+dominant,20,502,B&B sum-bound,2704,2704,11972,2.682,2.675,2.859,2.3,correct
+dominant,40,1063,DP,5704,5704,40434,3.359,3.288,3.404,81.6,correct
+dominant,40,1063,B&B fractional,5704,5704,134,0.106,0.105,0.128,6.3,correct
+dominant,40,1063,B&B sum-bound,5704,5704,2000001,455.617,450.283,472.777,6.3,truncated
+dominant,80,2091,DP,11146,11146,163178,12.991,12.884,13.216,242.6,correct
+dominant,80,2091,B&B fractional,11146,11146,186,0.286,0.277,0.309,19.3,correct
+dominant,80,2091,B&B sum-bound,11146,11146,2000001,429.441,427.296,431.3,20.4,truncated
+dominant,160,4432,DP,22472,22472,700416,55.362,55.163,55.87,860.0,correct
+dominant,160,4432,B&B fractional,22472,22472,697,0.976,0.959,1.006,59.7,correct
+dominant,160,4432,B&B sum-bound,22472,22472,2000001,425.918,424.849,448.355,60.5,truncated
+all_heavy,20,50,DP,0,0,0,0.008,0.007,0.008,2.9,correct
+all_heavy,20,50,B&B fractional,0,0,21,0.013,0.012,0.023,1.7,correct
+all_heavy,20,50,B&B sum-bound,0,0,21,0.013,0.011,0.015,1.7,correct
+all_heavy,40,50,DP,0,0,0,0.012,0.012,0.012,5.1,correct
+all_heavy,40,50,B&B fractional,0,0,41,0.023,0.022,0.029,2.8,correct
+all_heavy,40,50,B&B sum-bound,0,0,41,0.021,0.019,0.024,2.8,correct
+all_heavy,80,50,DP,0,0,0,0.023,0.023,0.023,9.8,correct
+all_heavy,80,50,B&B fractional,0,0,81,0.044,0.044,0.053,5.3,correct
+all_heavy,80,50,B&B sum-bound,0,0,81,0.037,0.037,0.044,5.3,correct
+all_heavy,160,50,DP,0,0,0,0.045,0.045,0.046,18.8,correct
+all_heavy,160,50,B&B fractional,0,0,161,0.086,0.085,0.097,10.8,correct
+all_heavy,160,50,B&B sum-bound,0,0,161,0.072,0.072,0.079,10.8,correct

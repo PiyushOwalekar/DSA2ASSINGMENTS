@@ -1,0 +1,4 @@
+Python 3.9.6 on macOS-27.2-arm64-arm-64bit
+processor: arm
+repetitions per cell: 5 (median reported); node limit: 2000000
+seed = n for each instance
